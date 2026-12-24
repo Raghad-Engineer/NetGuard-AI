@@ -12,7 +12,7 @@
 4. Evaluation & Visualization: Prints precision, recall, F1-score, and confusion matrices, and exports a diagnostic plot (netguard_results.png).
 
 ## Dataset Transparency Note
- Important: This project uses 100% synthetic (artificially generated) network telemetry data created via statistical distributions in `main.py`. The models are not trained on live enterprise packet captures.
+ Important: This project uses 100% synthetic (artificially generated) network telemetry data created via statistical distributions in main.py. The models are not trained on live enterprise packet captures.
 
 ## Libraries & Algorithms
 - Algorithms: Isolation Forest, One-Class Support Vector Machine (RBF Kernel)
