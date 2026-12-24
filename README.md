@@ -19,8 +19,8 @@
 - Libraries:numpy, pandas, scikit-learn, matplotlib
 
 ## Setup & Running on Windows (VS Code)
-1. Open the `NetGuard-AI` folder in **Visual Studio Code**.
-2. Open the integrated terminal (`Ctrl + ~`) and create a virtual environment:
+1. Open the NetGuard-AI folder in Visual Studio Code.
+2. Open the integrated terminal (Ctrl + ~) and create a virtual environment:
    ```bash
    python -m venv venv
    venv\Scripts\activate
@@ -35,5 +35,5 @@
    ```
 
 ## Future Improvements
-- Integrate live packet sniffing via `Scapy` or `PyShark` to score real-time local network traffic.
-- Export the trained `IsolationForest` model using `joblib` for lightweight edge deployment.
+- Integrate live packet sniffing via Scapy or PyShark to score real-time local network traffic.
+- Export the trained IsolationForest model using jobli` for lightweight edge deployment.
